@@ -15,7 +15,7 @@
         android:orientation="vertical"
         android:padding="10dp">
 
-        <!-- Carte de bienvenue -->
+
         <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="190dp"
@@ -155,6 +155,112 @@
                 android:textStyle="bold" />
 
         </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mon activité"
+            android:textSize="22sp"
+            android:textColor="#172554"
+            android:textStyle="bold"
+            android:layout_marginLeft="8dp"
+            android:layout_marginTop="10dp"/>
+
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:orientation="horizontal"
+            android:useDefaultMargins="false">
+
+            <!-- Carte Cours -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/WhiteCard"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="06"
+                    android:textSize="24sp"
+                    android:textColor="#5145E5"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Cours"
+                    android:textSize="14sp"
+                    android:textColor="#172554" />
+
+            </LinearLayout>
+
+            <!-- Carte Moyenne -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:layout_marginHorizontal="3dp"
+                android:background="@drawable/WhiteCard"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="15.5"
+                    android:textSize="24sp"
+                    android:textColor="#5145E5"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Moyenne"
+                    android:textSize="14sp"
+                    android:textColor="#172554" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="110dp"
+                android:layout_columnWeight="1"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/WhiteCard"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="02"
+                    android:textSize="24sp"
+                    android:textColor="#5145E5"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Absences"
+                    android:textSize="14sp"
+                    android:textColor="#172554" />
+
+            </LinearLayout>
+
+        </GridLayout>
+
+
+
 
     </LinearLayout>
 
