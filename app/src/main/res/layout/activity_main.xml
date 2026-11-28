@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
@@ -57,6 +56,7 @@
             </LinearLayout>
 
             <ImageView
+                android:id="@+id/imgHeaderProfile"
                 android:layout_width="75dp"
                 android:layout_height="75dp"
                 android:layout_gravity="end|top"
@@ -72,7 +72,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="18dp"
-            android:background="@drawable/WhiteCard"
+            android:background="@drawable/whitecard"
             android:orientation="vertical"
             android:padding="18dp">
 
@@ -110,6 +110,7 @@
                     android:orientation="vertical">
 
                     <TextView
+                        android:id="@+id/txtNomProfile"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Selma Benali"
@@ -118,6 +119,7 @@
                         android:textStyle="bold" />
 
                     <TextView
+                        android:id="@+id/txtSpecialiteNiveau"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="5dp"
@@ -126,6 +128,7 @@
                         android:textColor="#64748B" />
 
                     <TextView
+                        android:id="@+id/txtMatriculeProfile"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="5dp"
@@ -134,10 +137,11 @@
                         android:textColor="#64748B" />
 
                     <TextView
+                        android:id="@+id/txtEmailProfile"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="5dp"
-                        android:text="ahmed@campus.dz"
+                        android:text="benali@campus.dz"
                         android:textSize="13sp"
                         android:textColor="#64748B" />
 
@@ -181,7 +185,7 @@
                 android:layout_height="110dp"
                 android:layout_columnWeight="1"
                 android:layout_marginEnd="6dp"
-                android:background="@drawable/WhiteCard"
+                android:background="@drawable/whitecard"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -209,7 +213,7 @@
                 android:layout_height="110dp"
                 android:layout_columnWeight="1"
                 android:layout_marginHorizontal="3dp"
-                android:background="@drawable/WhiteCard"
+                android:background="@drawable/whitecard"
                 android:gravity="center"
                 android:orientation="vertical">
 
@@ -236,7 +240,7 @@
                 android:layout_height="110dp"
                 android:layout_columnWeight="1"
                 android:layout_marginStart="6dp"
-                android:background="@drawable/WhiteCard"
+                android:background="@drawable/whitecard"
                 android:gravity="center"
                 android:orientation="vertical">
 
