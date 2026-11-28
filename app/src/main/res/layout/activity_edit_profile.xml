@@ -1,0 +1,182 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F5FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Titre -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Modifier mon profil"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Carte du formulaire -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/WhiteCard"
+            android:padding="18dp">
+
+            <!-- Photo de profil -->
+            <ImageView
+                android:id="@+id/imgEditProfile"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_gravity="center"
+                android:src="@mipmap/profil2_round"
+                android:scaleType="centerCrop"
+                android:contentDescription="Photo de profil" />
+
+            <!-- Choisir une photo -->
+            <Button
+                android:id="@+id/btnChoisirImage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="8dp"
+                android:text="Choisir une photo"
+                android:textAllCaps="false" />
+
+            <!-- Informations personnelles -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Informations personnelles"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#172554" />
+
+            <EditText
+                android:id="@+id/edtNom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="Nom et prénom"
+                android:inputType="textPersonName"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/edtMatricule"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="Matricule"
+                android:inputType="text"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="Adresse e-mail"
+                android:inputType="textEmailAddress"
+                android:padding="12dp" />
+
+            <!-- Choix de la spécialité -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Spécialité"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#172554" />
+
+            <RadioGroup
+                android:id="@+id/rgSpecialite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="8dp">
+
+                <RadioButton
+                    android:id="@+id/rbInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Informatique" />
+
+                <RadioButton
+                    android:id="@+id/rbReseaux"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Réseaux et systèmes" />
+
+                <RadioButton
+                    android:id="@+id/rbIA"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Intelligence artificielle" />
+
+                <RadioButton
+                    android:id="@+id/rbDev"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Développement logiciel" />
+
+            </RadioGroup>
+
+            <!-- Choix du niveau -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Niveau"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#172554" />
+
+            <RadioGroup
+                android:id="@+id/rgNiveau"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="8dp">
+
+                <RadioButton
+                    android:id="@+id/rbLicence"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Licence" />
+
+                <RadioButton
+                    android:id="@+id/rbMaster"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Master 2" />
+
+            </RadioGroup>
+
+            <!-- Bouton Enregistrer -->
+            <Button
+                android:id="@+id/btnEnregistrer"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="24dp"
+                android:text="Enregistrer"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#5145E5" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
