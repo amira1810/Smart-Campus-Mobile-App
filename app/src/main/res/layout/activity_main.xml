@@ -288,7 +288,8 @@
                 android:textStyle="bold"
                 android:textColor="#5145A5"
                 android:textAllCaps="false"
-                android:backgroundTint="#E0E7FF" />
+                android:backgroundTint="#E0E7FF"
+                android:layout_gravity="fill"/>
 
             <!-- Bouton 2 : Intelligence Artificielle -->
             <Button
@@ -302,7 +303,8 @@
                 android:textStyle="bold"
                 android:textColor="#166534"
                 android:textAllCaps="false"
-                android:backgroundTint="#DCFCE7" />
+                android:backgroundTint="#DCFCE7"
+                android:layout_gravity="fill"/>
 
             <!-- Bouton 3 : Réseaux -->
             <Button
@@ -316,7 +318,8 @@
                 android:textStyle="bold"
                 android:textColor="#9D174D"
                 android:textAllCaps="false"
-                android:backgroundTint="#FCE7F3" />
+                android:backgroundTint="#FCE7F3"
+                android:layout_gravity="fill"/>
 
             <!-- Bouton 4 : Cloud Computing -->
             <Button
@@ -330,17 +333,18 @@
                 android:textStyle="bold"
                 android:textColor="#92400E"
                 android:textAllCaps="false"
-                android:backgroundTint="#FEF3C7" />
+                android:backgroundTint="#FEF3C7"
+                android:layout_gravity="fill"/>
 
         </GridLayout>
 
         <Button
             android:layout_width="match_parent"
-            android:layout_height="48dp"
+            android:layout_height="55dp"
             android:layout_marginTop="20dp"
-            android:text="Consulter mes notes"
+            android:text="Consulter mes notes >"
             android:textColor="#FFFFFF"
-            android:textSize="15sp"
+            android:textSize="16sp"
             android:textStyle="bold" />
 
 
